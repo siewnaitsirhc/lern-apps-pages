@@ -11,7 +11,9 @@ Dieses Repository dient ausschließlich der Veröffentlichung freigegebener, eig
 - Keine externen Build-Dienste erforderlich. GitHub Pages: Source „Deploy from a branch“, main, / (root); .nojekyll für statische Auslieferung.
 
 ## Anwendungen
-- Zahlen-Galaxis v1.0: `zahlengalaxis/index.html`
+- Zahlen-Galaxis v1.1: `zahlengalaxis/index.html`
 - Startseite: `index.html`
 
-Release 1.0 (SHA-256 HTML): `fa8531fe97d9eb4fcf007cdfc12d694d91c2094b6ebe54f1a414cb8781775b14`.
+Release 1.1 (SHA-256 HTML): `8bf58f7f894cffbb6c12410b582450fc42e8eded3a1293cf616f1655c755b605`.
+
+Space Cargo 2.0 mit freier Steuerung und austauschbarem Frachtraum. Spielstände der Version 1.0 bleiben im selben lokalen Profilformat erhalten.
