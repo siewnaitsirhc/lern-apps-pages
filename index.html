@@ -1,4 +1,60 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Lern-Apps</title><style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top right,#20365f,#0b1229 65%);color:#edf3ff;font:18px/1.5 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:clamp(20px,5vw,56px)}small,p{color:#b4c8ed}h1{font-size:clamp(32px,6vw,48px);margin:8px 0}article{border:1px solid #40577d;border-radius:22px;background:#111d38;padding:24px;margin-top:30px}h2{margin:8px 0}a{display:block;background:#416fc6;border:1px solid #8ebeff;color:white;font-weight:700;text-decoration:none;padding:14px;border-radius:14px;text-align:center}a:focus-visible{outline:3px solid #ffce70;outline-offset:3px}svg{width:80px;height:80px}footer{font-size:14px;margin-top:30px;color:#b4c8ed}
-</style></head><body><main><small>LERNEN UND SPIELEN</small><h1>Lern-Apps</h1><p>Wähle Deine nächste Mission.</p><article><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="60" cy="18" r="13" fill="#426ac0"/><ellipse cx="60" cy="18" rx="19" ry="5" transform="rotate(-25 60 18)" stroke="#91b9ec" fill="none" stroke-width="2"/><g transform="translate(36 41) rotate(35)"><path d="M0 -23Q17 -6 9 14H-9Q-17 -6 0 -23" fill="#dfe9ff"/><circle cy="-4" r="5" fill="#287cda" stroke="#a3d8ff" stroke-width="1.5"/><path d="M-9 4L-17 18L-7 14M9 4L17 18L7 14" fill="#e77359"/><path d="M-5 15L0 33L5 15" fill="#ffc154"/></g></svg><h2>Zahlen-Galaxis</h2><p>Mission 1.000.000. Erkunde die Planeten, übe den Zahlenstrahl und berge Fracht im Weltraum.</p><a href="./zahlengalaxis/">Mission starten</a></article><article><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="31" fill="#20365f" stroke="#91b9ec" stroke-width="2"/><path d="M40 11V17M40 63V69M11 40H17M63 40H69" stroke="#91b9ec" stroke-width="2" stroke-linecap="round"/><path d="M55 24L45 45 24 55 35 35Z" fill="#82d8c8" stroke="#dfe9ff" stroke-width="1.5"/><path d="M55 24L35 35 45 45Z" fill="#ffc154"/><circle cx="40" cy="40" r="3" fill="#dfe9ff"/></svg><h2>Heidelberger Schulkompass</h2><p>Pilot v0.2: Entdecke Deine Schulwünsche und erkunde die Heidelberger Schullandschaft für 2027/28. Kinder- und Erwachsenenfragebögen, individuelle Passungsanalyse und Schulverzeichnis mit Quellen und offenen Fragen.</p><a href="./schulkompass/">Schulkompass öffnen</a></article><footer>Keine Anmeldung. Profile und Spielstände werden lokal im Browser gespeichert, sofern dieser es zulässt.</footer></main></body></html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Private Webanwendungen</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#101722;color:#edf1f7;font:16px/1.6 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:clamp(24px,5vw,56px)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;letter-spacing:-.03em}
+.intro{max-width:760px;margin-top:14px;color:#c1cbd9;font-size:17px}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+article{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px;border:1px solid #374352;border-radius:16px;background:#1a2534}
+svg{width:72px;height:72px;flex-shrink:0}
+h2{font-size:22px;line-height:1.3}
+article p{color:#c1cbd9}
+.version{font-size:13px;font-weight:600;color:#c1cbd9}
+a{display:block;width:100%;margin-top:auto;background:#30496b;border:1px solid #6580a5;color:#fff;font-weight:650;text-decoration:none;padding:11px 16px;border-radius:9px;text-align:center}
+a:hover{background:#3d587d}a:focus-visible{outline:3px solid #ffce70;outline-offset:3px}
+.notice{margin-top:32px;border-top:1px solid #374352;padding-top:22px;color:#c1cbd9;font-size:14px}
+.notice h2{color:#edf1f7;font-size:16px;margin-bottom:8px}
+.notice p+p{margin-top:10px}
+footer{font-size:13px;margin-top:24px;color:#aab8ca}
+@media(max-width:620px){.apps{grid-template-columns:1fr;gap:14px;margin-top:24px}article{padding:20px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Private Webanwendungen</h1>
+<p class="intro">Eine Sammlung kleiner, explorativer Webanwendungen für den eigenen und familiären Gebrauch. Die Bereitstellung im Internet dient dazu, die Anwendungen auf verschiedenen eigenen Geräten nutzen zu können.</p>
+</header>
+<section class="apps" aria-label="Anwendungen">
+<article>
+<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="60" cy="18" r="13" fill="#426ac0"/><ellipse cx="60" cy="18" rx="19" ry="5" transform="rotate(-25 60 18)" stroke="#91b9ec" fill="none" stroke-width="2"/><g transform="translate(36 41) rotate(35)"><path d="M0 -23Q17 -6 9 14H-9Q-17 -6 0 -23" fill="#dfe9ff"/><circle cy="-4" r="5" fill="#287cda" stroke="#a3d8ff" stroke-width="1.5"/><path d="M-9 4L-17 18L-7 14M9 4L17 18L7 14" fill="#e77359"/><path d="M-5 15L0 33L5 15" fill="#ffc154"/></g></svg>
+<h2>Zahlen-Galaxis</h2>
+<p>Browserbasiertes Lernspiel zum Üben von Zahlenräumen, Schätzen und Zuordnen.</p>
+<p class="version">Version 1.1</p>
+<a href="./zahlengalaxis/">Zahlen-Galaxis öffnen</a>
+</article>
+<article>
+<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="31" fill="#20365f" stroke="#91b9ec" stroke-width="2"/><path d="M40 11V17M40 63V69M11 40H17M63 40H69" stroke="#91b9ec" stroke-width="2" stroke-linecap="round"/><path d="M55 24L45 45 24 55 35 35Z" fill="#82d8c8" stroke="#dfe9ff" stroke-width="1.5"/><path d="M55 24L35 35 45 45Z" fill="#ffc154"/><circle cx="40" cy="40" r="3" fill="#dfe9ff"/></svg>
+<h2>Heidelberger Schulkompass</h2>
+<p>Familieninterne Webanwendung zur strukturierten Schulorientierung und gemeinsamen Entscheidungsfindung. Mit individuellen Profilen, Passungsanalysen, Familienkompass und Erkundungsnotizen.</p>
+<p class="version">Version 0.5.0 · Familienrelease</p>
+<a href="./schulkompass/">Schulkompass öffnen</a>
+</article>
+</section>
+<section class="notice" aria-labelledby="hinweis">
+<h2 id="hinweis">Hinweise zur Nutzung</h2>
+<p>Diese Anwendungen sind technisch öffentlich erreichbar, richten sich jedoch ausschließlich an den privaten Gebrauch. Sie sind keine offiziellen Veröffentlichungen, keine kommerziellen Angebote und nicht als fachlich validierte Produkte oder Beratungsangebote zu verstehen.</p>
+<p>Für die Richtigkeit, Vollständigkeit, Aktualität und Verfügbarkeit der Inhalte und Funktionen wird keine Gewähr übernommen. Ergebnisse dienen ausschließlich der persönlichen Orientierung und ersetzen keine eigenständige Prüfung oder fachliche Beratung. Die Nutzung erfolgt auf eigene Verantwortung. Eine Haftung ist ausgeschlossen, soweit gesetzlich zulässig.</p>
+</section>
+<footer>Keine Anmeldung. Profile, Spielstände und persönliche Notizen werden lokal im jeweiligen Browser gespeichert, sofern dieser es zulässt. Es findet keine automatische Synchronisierung zwischen Geräten statt.</footer>
+</main>
+</body>
+</html>
