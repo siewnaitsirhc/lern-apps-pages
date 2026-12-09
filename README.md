@@ -12,11 +12,11 @@ Dieses Repository dient ausschließlich der Veröffentlichung freigegebener, eig
 
 ## Anwendungen
 - Zahlen-Galaxis v1.1: `zahlengalaxis/index.html`
-- Heidelberger Schulkompass Pilot v0.3.1: `schulkompass/index.html` (allgemeine, öffentlich recherchierte Schulmerkmale; keine personenbezogenen Schulzuordnungen)
+- Heidelberger Schulkompass Pilot v0.4: `schulkompass/index.html` (allgemeine, öffentlich recherchierte Schulmerkmale; keine personenbezogenen Schulzuordnungen)
 - Startseite: `index.html`
 
 Release 1.1 (SHA-256 HTML): `8bf58f7f894cffbb6c12410b582450fc42e8eded3a1293cf616f1655c755b605`.
 
 Space Cargo 2.0 mit freier Steuerung und austauschbarem Frachtraum. Spielstände der Version 1.0 bleiben im selben lokalen Profilformat erhalten.
 
-Schulkompass Pilot v0.3.1: Git-Blob `3cce4dc5a1c0fdbac2fb991281953b1b6d5063da`. Individuelle Passungsanalyse mit Schuldaten v0.2.0; bestehende Profile bleiben im Schema 1 kompatibel. Build, 45 Rechentestgruppen und 29 isolierte Chromium-Prüfpunkte bestanden. Echte Browserpersistenz nicht verifiziert.
+Schulkompass Pilot v0.4: Git-Blob `2109829118f9c3e43baf717f9b151062ead1d7da`. Individuelle Passung und Familienkompass; Schuldaten v0.2.0 und Profilformat unverändert. 45/45 S03, 17/17 S04 und 38/38 isolierte Chromium-Prüfpunkte bestanden. Echte Browserpersistenz nicht verifiziert.
